@@ -1,0 +1,70 @@
+### Version 2.2.3
+* Fixed an issue with the addon attempting to filter on the Buyback tab.  
+
+### Version 2.2.2
+* Fixed an issue with Evokers not having an armor type associated, so vendors would hide all armor.  
+
+### Version 2.2.1
+* Fixed checks for "already known" items.  Blizzard uses a different case on different items, and I wasn't previously checking for case sensitivity.   Should be resolved now.   
+
+### Version 2.2.0
+* Gear is now filtered out by default if it's not the preferred armor type for your class.  
+
+### Version 2.1.0
+* Added support for filtering of Decor items
+
+### Version 2.0.6
+* Updating for 12.0 launch
+
+### Version 2.0.5
+* Updating for 11.2.7 releasing this week
+
+### Version 2.0.4
+* Some minor code cleanup / optimization
+* Added a link to my Discord server in the settings
+
+### Version 2.0.3
+* Left my debugging turned on.   Whoops!   
+
+### Version 2.0.2
+* Added filtering for the BACK slot - I had somehow missed this previously.  
+
+### Version 2.0.1
+* Cleaned up category names (removed the -- for cleaner look)
+* Added option to hide empty categories from displaying (set as default)
+
+
+### Version 2.0
+* The addon is now hooked in to the Options menu, and includes several configurable options
+* Known Items fader and Filtered Items fader now have configurable alpha levels.  A user can choose to set filtered items to 0.0 (completely hidden), while showing known items at a faded 0.3.  These two options are indepenent so users can adjust to their liking.  There is an item preview so you can have an idea of what the settings will look like without visiting a vendor.  
+* There is now a configuration option for collectable pets, allowing the user to decided whether pets are considered collected at 1/3, or whether they are considered collected only after having the max of 3/3.  The checkbox in the options panel is enabled by default, and sets collection criteria to 1/3.  Unchecking this box will only fade a pet when the user has all 3/3.  Thank you azurefukki for the suggestion.  
+* When opening a vendor window, the filter will now always default to Show All.  If you prefer the filter to be persistent across vendors, uncheck the setting in the Options panel.  
+* Adding support for Mists of Pandaria Classic!!  
+* The dropdown menu is now DYNAMIC!!  It will only show items that the vendor sells.  Now instead of filtering for mounts, scrolling through the pages to find out there aren't any, the filter won't show mounts if there aren't any.  Same goes for every item.   
+* Added support for recipes / patterns to the filter menu (thank you u/Lausten/ for the suggestion)
+
+
+### Version 1.1
+* Finally resolved the issue some users were experiencing with already known items not fading out
+* The issue was caused by an incompatiblity with DialogUI, since both addons are adjusting display states of the UI
+* I have added a bit of extra code to work around the compatibility issue, and they should be playing nice together now (and hopefully with any other addon that changes display elements)
+
+### Version 1.0.8
+* Additional cleanup of the code that sets the alpha for known items
+
+### Version 1.0.6
+*   Adjustments to the alpha for known items (reduced from 0.4 to 0.1).   Should be much more clear which items are already know, and which items aren't matching our filter. 
+*   Support for /vf commands now
+    *   /vf version to check currently installed version (helpful for debugging)
+
+### Version 1.0.5
+*   Fixed an issue where known pets were not faded out.  
+    *   The prior criteria was to look for any item marked "already known"
+    *   However, pets instead show "Collected (1/3)", 2/3, etc.  
+    *   The code now checks for the number collected and treats the item as known if at least 1 is collected
+
+### Version 1.0.4
+*   Cleaned up the filter menu text to everything fits cleaner in the display.  
+    *   Previously it would show:  Filter: Mounts
+    *   Now it simply shows:  Mounts
+    *   This helps clean up the menu so text fits the box like it should

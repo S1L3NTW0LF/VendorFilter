@@ -1,0 +1,11 @@
+## Interface: 050503, 120000, 120001
+## Title: Vendor Filter
+## Notes: Adds a filter to the vendor UI
+## Author: S1L3NTW0LF74
+## Version: 2.2.3
+## SavedVariables: VendorFilterDB
+
+VendorFilter_Definitions.lua
+VendorFilter_Detections.lua
+VendorFilter_Settings.lua
+VendorFilter.lua
